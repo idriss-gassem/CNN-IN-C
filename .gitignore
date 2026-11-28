@@ -1,0 +1,25 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+a.out
+*.exe
+*.out
+
+# Build & Debug directories
+build/
+bin/
+*.dSYM/
+core
+
+# CNN Datasets & Saved Model Weights
+data/
+datasets/
+*.bin
+*.weights
+*.model
+*.idx*-ubyte
+
+# Fresh Editor session state
+.fresh/session.json
