@@ -1,12 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
-typedef struct{
-    int height; //height and width of the image (example:1920x1080)
-    int width; 
-    int depth; //numbder of channels (3 for RGB images)
-    float *buffer; //block that ocntains actual pixel values
-} tensor;
+#include "tensor.h"
 tensor NILL = {.height = 0, .width = 0, .depth = 0,.buffer = NULL};
 tensor malloc_tensor(int height, int width, int depth){
     tensor output = { .height=height, .width = width, .depth = depth};
